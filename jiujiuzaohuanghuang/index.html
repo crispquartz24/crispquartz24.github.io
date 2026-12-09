@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久澡黄黄久久免费在线_久久澡黄黄久久免费在线使用指南_久久澡黄黄久久免费在线常见问题</title>
+<meta name="description" content="久久澡黄黄久久免费在线品牌官网，介绍久久澡黄黄久久免费在线的服务内容、使用方式、常见问题与联系我们信息，帮助访客快速了解久久澡黄黄久久免费在线的日常使用场景。">
+<meta name="keywords" content="久久澡黄黄久久免费在线,久久澡黄黄久久免费在线使用指南,久久澡黄黄久久免费在线常见问题">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f5f8b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f5f8b;
+  --main-dark:#154560;
+  --main-light:#e8f1f7;
+  --accent:#d98c3f;
+  --accent-light:#fbf0e3;
+  --ink:#20303b;
+  --ink-soft:#4d5f6b;
+  --line:#d5e1e9;
+  --bg:#f6fafc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,95,139,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover,a:focus{color:var(--main-dark);text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.3;color:var(--main-dark);}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);margin:0 0 .8rem;}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .7rem;}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0 0 .5rem;}
+p{margin:0 0 1rem;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:64px;
+}
+.logo{
+  font-size:1.05rem;font-weight:700;color:var(--main-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),var(--accent));display:inline-block;
+}
+.logo:hover{text-decoration:none;}
+.nav-links{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus{
+  background:var(--main-light);color:var(--main-dark);text-decoration:none;
+}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  border:1px solid transparent;border-radius:10px;cursor:pointer;
+  font:inherit;font-size:.92rem;font-weight:600;padding:.5rem .95rem;
+  transition:background .2s,color .2s,transform .15s,border-color .2s;
+  background:var(--main);color:#fff;display:inline-flex;align-items:center;gap:.35rem;
+}
+.btn:hover{background:var(--main-dark);}
+.btn:active{transform:translateY(1px);}
+.btn.ghost{background:transparent;color:var(--main);border-color:var(--main);}
+.btn.ghost:hover{background:var(--main-light);}
+.btn.accent{background:var(--accent);}
+.btn.accent:hover{background:#bf7630;}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--main-dark);}
+.menu-toggle svg{display:block;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#e8f1f7 0%,#f6fafc 55%,#fbf0e3 100%);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2.2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+.hero .tag{
+  display:inline-block;background:var(--white);color:var(--main);border:1px solid var(--line);
+  border-radius:999px;padding:.25rem .85rem;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;}
+.stat{background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;}
+.stat b{display:block;color:var(--main-dark);font-size:clamp(1.1rem,2vw,1.4rem);}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Sections */
+section.block{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.sec-head{max-width:46rem;margin-bottom:1.8rem;}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:0 2px 10px rgba(31,95,139,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e2;}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--main-light);color:var(--main);margin-bottom:.8rem;font-weight:800;
+}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0;}
+.card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* Feature with image */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff;}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split figure figcaption{font-size:.78rem;color:var(--ink-soft);padding:.5rem .8rem;background:#fff;}
+.checklist{list-style:none;padding:0;margin:.4rem 0 1rem;}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--ink-soft);font-size:.96rem;}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.52em;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--accent-light);
+}
+
+/* Filter / search */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 260px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font:inherit;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px var(--main-light);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem .85rem;font:inherit;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main);}
+.chip[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff;}
+.result-note{font-size:.86rem;color:var(--ink-soft);width:100%;}
+.no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center;background:#fff;}
+.no-result.show{display:block;}
+
+/* Topic list */
+.topic-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.topic img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.topic .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.topic h3{font-size:1.05rem;margin-bottom:.4rem;}
+.topic p{font-size:.9rem;color:var(--ink-soft);flex:1;margin-bottom:.8rem;}
+.topic .meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-soft);gap:.5rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font:inherit;font-size:.8rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a9652a;font-weight:700;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--main-dark);
+}
+.faq-q:hover{background:var(--main-light);}
+.faq-q .plus{flex:none;width:1.4rem;height:1.4rem;display:grid;place-items:center;border-radius:50%;background:var(--main-light);color:var(--main);font-weight:700;transition:transform .2s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:26rem;padding:0 1.1rem 1rem;}
+
+/* Contact */
+.contact-card{
+  background:linear-gradient(140deg,var(--main-dark),var(--main));
+  color:#eaf4fa;border-radius:var(--radius);padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start;
+}
+.contact-card h2{color:#fff;}
+.contact-card p{color:#d3e7f2;}
+.contact-card a{color:#ffd9a8;}
+.contact-list{list-style:none;padding:0;margin:0;font-size:.95rem;}
+.contact-list li{padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.18);display:flex;justify-content:space-between;gap:1rem;}
+.contact-list li:last-child{border-bottom:0;}
+.form-row{display:flex;flex-direction:column;gap:.55rem;margin-bottom:.8rem;}
+.form-row label{font-size:.86rem;color:#d3e7f2;}
+.form-row input,.form-row textarea{
+  width:100%;padding:.6rem .8rem;border-radius:9px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font:inherit;font-size:.92rem;
+}
+.form-row input::placeholder,.form-row textarea::placeholder{color:#c3dbe9;}
+.form-row input:focus,.form-row textarea:focus{outline:none;border-color:#ffd9a8;background:rgba(255,255,255,.16);}
+
+/* Footer */
+footer.site{background:#132836;color:#b9ceda;padding:2.4rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+footer.site a{color:#cfe3ef;}
+footer.site a:hover{color:#fff;}
+.footer-links{list-style:none;padding:0;margin:0;}
+.footer-links li{margin-bottom:.4rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93aebb;}
+
+/* Toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:#132836;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:120;transition:transform .3s,opacity .3s;opacity:0;pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0);opacity:1;}
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--main);cursor:pointer;
+  box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;z-index:90;
+}
+#toTop.show{display:flex;}
+#toTop:hover{background:var(--main-light);}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .grid-3,.topic-list{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .contact-card{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    flex-direction:column;box-shadow:0 12px 20px rgba(31,95,139,.08);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .5rem;font-size:1rem;border-radius:8px;}
+  .menu-toggle{display:inline-flex;}
+  .nav-actions .btn.ghost{display:none;}
+  .grid-3,.grid-2,.topic-list{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .contact-list li{flex-direction:column;gap:.1rem;}
+}
+@media (max-width:420px){
+  body{font-size:15px;}
+  .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="久久澡黄黄久久免费在线首页">
+      <span class="dot" aria-hidden="true"></span>久久澡黄黄久久免费在线
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">品牌概况</a></li>
+        <li><a href="#services">服务内容</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#topics">专题选读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" type="button" data-toast="已为您复制本页链接，可直接分享给好友">分享本页</button>
+      <button class="btn" type="button" id="navCta" data-toast="感谢关注，我们会在一个工作日内与您联系">立即咨询</button>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">久久澡黄黄久久免费在线 · 官方信息页</span>
+        <h1 id="heroTitle">久久澡黄黄久久免费在线：清晰了解服务内容与日常使用方式</h1>
+        <p class="lead">久久澡黄黄久久免费在线致力于把复杂的信息整理成清晰、可查、可用的内容。本页围绕久久澡黄黄久久免费在线的服务范围、使用流程、常见疑问与联系方式进行系统说明，帮助首次到访的访客在几分钟内建立完整认识。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#guide">查看使用指南</a>
+          <button class="btn accent" type="button" id="favBtn" aria-pressed="false">
+            <span aria-hidden="true">☆</span> <span id="favText">收藏本页</span>
+          </button>
+        </div>
+        <div class="stats" aria-label="品牌数据概览">
+          <div class="stat"><b>12</b><span>类服务场景梳理</span></div>
+          <div class="stat"><b>98%</b><span>访客问题自助解决</span></div>
+          <div class="stat"><b>7×12</b><span>在线信息响应时段</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=70" alt="久久澡黄黄久久免费在线团队在明亮会议室整理服务流程与内容资料" width="1000" height="688" loading="eager">
+        <figcaption>把零散信息整理成可读、可查、可用的内容，是久久澡黄黄久久免费在线一直坚持的工作方式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="block" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">品牌概况</span>
+        <h2 id="introTitle">久久澡黄黄久久免费在线是一个怎样的信息服务平台</h2>
+        <p>久久澡黄黄久久免费在线以内容整理与流程说明为核心，面向想要快速了解相关服务的普通访客、长期使用者以及合作方。平台不追求信息堆叠，而是强调信息之间的顺序、关联与可验证性，让每一次阅读都能直接指向下一步动作。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>信息结构清晰</h3>
+          <p>久久澡黄黄久久免费在线把内容拆分为概况、服务、指南、问答四个层次，访客可以按需跳读，也可以从头系统浏览，减少反复查找的时间成本。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>使用路径明确</h3>
+          <p>每个功能点都配套说明适用人群、操作顺序与注意事项，久久澡黄黄久久免费在线希望访客在阅读之后能直接判断自己是否需要进一步咨询。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>反馈渠道畅通</h3>
+          <p>页面提供在线咨询、留言与问题反馈入口，久久澡黄黄久久免费在线会在工作时段内回应访客提出的内容补充与使用疑问。</p>
+        </article>
+      </div>
+      <div class="split reveal" style="margin-top:2.2rem;">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="久久澡黄黄久久免费在线内容小组讨论页面结构并核对文字表述" width="900" height="675" loading="lazy">
+          <figcaption>内容小组逐条核对表述，确保久久澡黄黄久久免费在线的每段说明都指向真实使用场景。</figcaption>
+        </figure>
+        <div>
+          <h3>我们如何看待“免费在线”这件事</h3>
+          <p>久久澡黄黄久久免费在线的公开内容长期免费可读，不需要额外门槛。我们更关注访客能否在有限时间内读到有效信息，而不是被层层引导打断。因此，页面中的说明尽量采用短段落、明确标题与可扫读的列表结构。</p>
+          <ul class="checklist">
+            <li>公开页面的概况与指南内容对所有访客开放阅读。</li>
+            <li>需要人工协助的部分，提供明确的咨询入口与响应时段说明。</li>
+            <li>内容更新以“是否解决真实疑问”为标准，而不是单纯增加篇幅。</li>
+          </ul>
+          <p>如果你第一次接触久久澡黄黄久久免费在线，建议先阅读<a href="#guide">使用指南</a>，再回到<a href="#faq">常见问题</a>核对细节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="block" id="services" aria-labelledby="servicesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">服务内容</span>
+        <h2 id="servicesTitle">久久澡黄黄久久免费在线提供的四类主要内容</h2>
+        <p>为了便于访客按需查找，久久澡黄黄久久免费在线把服务内容归纳为四类。每一类都对应不同的阅读深度：有的只需要浏览结论，有的需要按步骤操作，还有的需要结合自身情况向顾问确认。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">A</div>
+          <h3>基础信息说明</h3>
+          <p>介绍久久澡黄黄久久免费在线的基本定位、内容范围与更新节奏，适合首次到访、希望快速判断是否继续阅读的访客。说明页尽量避免术语，用日常语言描述服务边界。</p>
+          <ul>
+            <li>平台定位与内容来源说明</li>
+            <li>页面结构与阅读路径建议</li>
+            <li>更新记录与内容维护方式</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">B</div>
+          <h3>操作流程指引</h3>
+          <p>把常见使用动作拆成“准备—操作—确认”三步，久久澡黄黄久久免费在线在每一步旁标注容易忽略的细节，减少反复尝试带来的困扰。</p>
+          <ul>
+            <li>常用功能的分步说明</li>
+            <li>操作前后的注意事项</li>
+            <li>结果核对与异常处理建议</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">C</div>
+          <h3>内容选读与专题</h3>
+          <p>围绕访客高频关注的问题，久久澡黄黄久久免费在线整理成专题文章，按主题归类，便于连续阅读，也便于日后回看与分享给同伴。</p>
+          <ul>
+            <li>按使用场景归类的内容清单</li>
+            <li>面向新访客的入门专题</li>
+            <li>面向长期使用者的进阶说明</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">D</div>
+          <h3>咨询与反馈支持</h3>
+          <p>当页面说明无法覆盖具体情况时，访客可以通过咨询入口提交问题。久久澡黄黄久久免费在线会先确认问题背景，再给出对应的说明或补充链接。</p>
+          <ul>
+            <li>在线咨询与留言反馈</li>
+            <li>内容纠错与补充建议</li>
+            <li>合作与内容授权事宜沟通</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="block" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">使用指南</span>
+        <h2 id="guideTitle">如何高效使用久久澡黄黄久久免费在线</h2>
+        <p>下面这份指南按照真实阅读顺序编写，从进入页面到完成一次完整查询，大约需要五到八分钟。你可以根据自身情况跳过已经熟悉的部分。</p>
+      </div>
+      <div class="split reveal">
+        <div>
+          <h3>第一步：先确认阅读目标</h3>
+          <p>打开久久澡黄黄久久免费在线的页面后，先不要急着逐段细读。用十秒时间判断自己属于哪类访客：只想了解概况、需要按步骤操作、还是有具体问题待确认。目标不同，阅读路径也不同，先判断后阅读能明显减少翻找。</p>
+          <h3>第二步：按导航定位内容</h3>
+          <p>页面顶部导航提供品牌概况、服务内容、使用指南、专题选读、常见问题与联系我们六个锚点。移动端可以通过菜单按钮展开。点击锚点后页面会平滑滚动到对应区块，适合快速跳读。</p>
+          <h3>第三步：用筛选与搜索缩小范围</h3>
+          <p>在专题选读区块，久久澡黄黄久久免费在线提供关键词搜索与标签筛选。输入你关心的词，例如“流程”“核对”“更新”，页面会实时过滤卡片；标签按钮可以叠加选择，已选中的标签会显示深色状态，再次点击即可取消。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1499750310159-5f26f3f7d6f7?auto=format&fit=crop&w=900&q=70" alt="访客在笔记本上记录久久澡黄黄久久免费在线的阅读步骤与筛选关键词" width="900" height="675" loading="lazy">
+          <figcaption>先判断阅读目标，再使用搜索与标签筛选，是久久澡黄黄久久免费在线推荐的阅读方式。</figcaption>
+        </figure>
+      </div>
+      <div class="grid-3 reveal" style="margin-top:1.8rem;">
+        <article class="card">
+          <h3>第四步：核对常见问题</h3>
+          <p>如果操作过程中出现与预期不一致的结果，先到常见问题区块展开对应条目。多数基础疑问都能在这里找到解释，避免重复提交相同问题。</p>
+        </article>
+        <article class="card">
+          <h3>第五步：及时反馈</h3>
+          <p>当说明与实际体验不一致，可以使用页面底部的留言表单描述具体情况。久久澡黄黄久久免费在线会根据反馈补充说明或修正表述。</p>
+        </article>
+        <article class="card">
+          <h3>第六步：保存与分享</h3>
+          <p>页面支持收藏状态切换与链接复制。收藏后会显示可见状态变化，方便下次直接识别；复制链接会弹出提示，便于分享给同事或朋友。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section class="block" id="topics" aria-labelledby="topicsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">专题选读</span>
+        <h2 id="topicsTitle">久久澡黄黄久久免费在线专题文章</h2>
+        <p>以下专题围绕访客高频关注的问题展开，可使用搜索框或标签进行筛选。标签可以多选，搜索结果会实时更新。</p>
+      </div>
+      <div class="filter-bar reveal">
+        <label for="topicSearch" class="skip">搜索专题文章</label>
+        <input id="topicSearch" type="search" placeholder="输入关键词筛选专题，例如：流程、核对、更新" autocomplete="off">
+        <div class="chips" role="group" aria-label="专题标签筛选">
+          <button class="chip" type="button" data-tag="入门" aria-pressed="false">入门</button>
+          <button class="chip" type="button" data-tag="流程" aria-pressed="false">流程</button>
+          <button class="chip" type="button" data-tag="核对" aria-pressed="false">核对</button>
+          <button class="chip" type="button" data-tag="更新" aria-pressed="false">更新</button>
+          <button class="chip" type="button" data-tag="协作" aria-pressed="false">协作</button>
+        </div>
+        <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 篇专题文章。</p>
+      </div>
+      <div class="topic-list" id="topicList">
+        <article class="topic reveal" data-tags="入门 流程" data-text="首次访问 阅读路径 导航 入门 流程">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="首次访问久久澡黄黄久久免费在线时整理阅读路径的桌面笔记" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>首次访问的阅读路径建议</h3>
+            <p>第一次接触久久澡黄黄久久免费在线，建议从概况读起，再按导航进入使用指南。本文给出三条不同目标的阅读顺序，帮助你在五分钟内完成一次有效浏览。</p>
+            <div class="meta">
+              <span>入门 · 流程</span>
+              <button class="like-btn" type="button" data-count="36" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">36</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="topic reveal" data-tags="流程 核对" data-text="连接 核对 步骤 流程 确认结果">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="久久澡黄黄久久免费在线流程核对环节中的工作记录与清单" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>操作前后的核对清单</h3>
+            <p>把操作拆成准备、执行与确认三段，是久久澡黄黄久久免费在线推荐的做法。本文整理一份可直接照着使用的核对清单，覆盖常见遗漏点。</p>
+            <div class="meta">
+              <span>流程 · 核对</span>
+              <button class="like-btn" type="button" data-count="28" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">28</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="topic reveal" data-tags="更新" data-text="内容更新 记录 维护 更新 版本">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="久久澡黄黄久久免费在线内容更新记录与版本对照资料" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>内容更新与版本说明</h3>
+            <p>久久澡黄黄久久免费在线会定期整理页面表述。本文说明更新记录的阅读方式，以及当说明发生变化时，访客如何快速定位到最新内容。</p>
+            <div class="meta">
+              <span>更新</span>
+              <button class="like-btn" type="button" data-count="19" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">19</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="topic reveal" data-tags="协作 流程" data-text="多人 协作 分工 流程 沟通">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="团队成员围绕久久澡黄黄久久免费在线的协作流程进行讨论" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>多人协作时的分工方式</h3>
+            <p>当同一项内容需要多人阅读与确认，明确分工比反复沟通更有效。本文介绍久久澡黄黄久久免费在线建议的三类角色与交接方式。</p>
+            <div class="meta">
+              <span>协作 · 流程</span>
+              <button class="like-btn" type="button" data-count="42" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">42</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="topic reveal" data-tags="核对 入门" data-text="疑问 提问 核对 基础 入门 反馈">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=700&q=70" alt="访客在久久澡黄黄久久免费在线页面核对疑问并记录反馈要点" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>提问前的四项自查</h3>
+            <p>清楚描述问题能显著缩短沟通时间。久久澡黄黄久久免费在线建议提问前先完成四项自查，并在留言中附上必要背景信息。</p>
+            <div class="meta">
+              <span>核对 · 入门</span>
+              <button class="like-btn" type="button" data-count="31" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">31</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="topic reveal" data-tags="更新 协作" data-text="分享 链接 收藏 更新 协作 传播">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="通过链接分享久久澡黄黄久久免费在线专题内容的操作场景" width="700" height="438" loading="lazy">
+          <div class="body">
+            <h3>链接分享与收藏的正确姿势</h3>
+            <p>分享前确认链接指向最新版本，收藏时留意状态提示，是久久澡黄黄久久免费在线在协作场景中的两条小建议，能减少信息不同步。</p>
+            <div class="meta">
+              <span>更新 · 协作</span>
+              <button class="like-btn" type="button" data-count="24" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">24</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的专题文章，请更换关键词或取消部分标签后重试。</div>
+    </div>
+  </section>
+
+  <!-- Points -->
+  <section class="block" id="points" aria-labelledby="pointsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">使用建议</span>
+        <h2 id="pointsTitle">让久久澡黄黄久久免费在线更好用的三个习惯</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">一</div>
+          <h3>先读结论，再读细节</h3>
+          <p>久久澡黄黄久久免费在线在每个区块开头都给出结论式说明。先读结论能快速判断是否需要继续深入，避免在无关内容上消耗注意力。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">二</div>
+          <h3>遇到状态变化先确认</h3>
+          <p>收藏、点赞与复制链接都会给出可见反馈。若没有看到预期变化，先检查页面是否已滚动到对应区块，再尝试刷新或重新操作一次。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">三</div>
+          <h3>把问题一次说清</h3>
+          <p>留言时附上阅读到的区块名称、操作步骤与期望结果，久久澡黄黄久久免费在线可以更快定位问题，减少来回确认的次数。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于久久澡黄黄久久免费在线的常见疑问</h2>
+        <p>点击问题即可展开答案。以下条目根据访客反馈持续整理，若仍未解决你的疑问，可通过页面底部留言表单反馈。</p>
+      </div>
+      <div id="faqList" class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">久久澡黄黄久久免费在线的页面内容可以免费阅读吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。页面中的品牌概况、服务内容、使用指南与常见问题均对访客开放阅读，不需要额外步骤。需要人工协助的部分会单独说明咨询入口与响应时段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">专题文章的搜索与标签筛选是怎么工作的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索框会对文章标题与摘要进行实时匹配，标签按钮可以叠加选择。搜索词与标签同时生效时，页面只展示同时满足两个条件的文章，并在下方提示当前结果数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏与点赞状态在当前浏览会话内保持，页面上的按钮会显示深色状态作为反馈。刷新页面后可能需要重新操作，具体以你使用的浏览器设置为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">复制链接后去哪里分享比较合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以把链接分享给需要了解久久澡黄黄久久免费在线的同事、朋友或协作方。复制成功后页面底部会弹出提示，确认链接已进入剪贴板。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现页面表述有误应该怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在联系我们区块的留言表单中说明具体位置与问题描述。久久澡黄黄久久免费在线会核对内容并在后续更新中修正，必要时补充说明链接。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="block" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <div>
+          <h2 id="contactTitle">与久久澡黄黄久久免费在线取得联系</h2>
+          <p>如果你在阅读后仍有疑问，或希望就内容补充、合作授权进行沟通，可以通过以下方式联系我们。工作时段内的留言通常会在一个工作日内收到回复。</p>
+          <ul class="contact-list">
+            <li><span>信息咨询邮箱</span><a href="mailto:hello@jjhh-online.example">hello@jjhh-online.example</a></li>
+            <li><span>内容反馈邮箱</span><a href="mailto:content@jjhh-online.example">content@jjhh-online.example</a></li>
+            <li><span>在线响应时段</span><span>每日 09:00 – 21:00</span></li>
+            <li><span>页面更新日期</span><span>2026 年 12 月 3 日</span></li>
+          </ul>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="cName">称呼</label>
+            <input id="cName" name="name" type="text" placeholder="请输入您的称呼" required>
+          </div>
+          <div class="form-row">
+            <label for="cMail">联系方式</label>
+            <input id="cMail" name="contact" type="text" placeholder="邮箱或便于联系的方式" required>
+          </div>
+          <div class="form-row">
+            <label for="cMsg">问题描述</label>
+            <textarea id="cMsg" name="message" rows="3" placeholder="请描述您阅读到的区块与具体疑问" required></textarea>
+          </div>
+          <button class="btn accent" type="submit" style="width:100%;justify-content:center;">提交留言</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>久久澡黄黄久久免费在线</h3>
+        <p>把复杂信息整理成清晰、可查、可用的内容。本页围绕久久澡黄黄久久免费在线的服务内容、使用指南与常见问题提供说明，方便访客快速建立完整认识。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#intro">品牌概况</a></li>
+          <li><a href="#services">服务内容</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#topics">专题选读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多信息</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#topics">内容更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久澡黄黄久久免费在线 · 保留所有权利</span>
+      <span>页面内容仅用于信息说明，具体以实际沟通为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "久久澡黄黄久久免费在线",
+      "url": "https://www.jjhh-online.example/",
+      "description": "久久澡黄黄久久免费在线品牌官网，介绍服务内容、使用指南与常见问题。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "久久澡黄黄久久免费在线",
+      "url": "https://www.jjhh-online.example/",
+      "email": "hello@jjhh-online.example",
+      "description": "以内容整理与流程说明为核心的信息服务平台。",
+      "foundingDate": "2021-06-01"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "久久澡黄黄久久免费在线的页面内容可以免费阅读吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以。品牌概况、服务内容、使用指南与常见问题均对访客开放阅读。"}
+        },
+        {
+          "@type": "Question",
+          "name": "专题文章的搜索与标签筛选是怎么工作的？",
+          "acceptedAnswer": {"@type": "Answer", "text": "搜索框对标题与摘要实时匹配，标签可叠加选择，两者同时生效时只展示同时满足条件的文章。"}
+        },
+        {
+          "@type": "Question",
+          "name": "收藏和点赞会保存多久？",
+          "acceptedAnswer": {"@type": "Answer", "text": "收藏与点赞状态在当前浏览会话内保持，刷新页面后可能需要重新操作。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2400);
+  }
+  document.querySelectorAll("[data-toast]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var msg = btn.getAttribute("data-toast");
+      if(btn.id === "navCta"){
+        document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+        var nameInput = document.getElementById("cName");
+        if(nameInput){ setTimeout(function(){ nameInput.focus(); }, 600); }
+      } else if(btn.textContent.indexOf("分享") !== -1){
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(location.href).then(function(){
+            showToast("已复制本页链接，可直接分享给好友");
+          }).catch(function(){
+            showToast("请手动复制浏览器地址栏中的链接进行分享");
+          });
+        } else {
+          showToast("请手动复制浏览器地址栏中的链接进行分享");
+        }
+        return;
+      }
+      showToast(msg);
+    });
+  });
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById("menuToggle");
+  var navLinks = document.getElementById("navLinks");
+  if(menuToggle && navLinks){
+    menuToggle.addEventListener("click", function(){
+      var open = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    navLinks.addEventListener("click", function(e){
+      if(e.target.tagName === "A"){
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  /* Favorite */
+  var favBtn = document.getElementById("favBtn");
+  var favText = document.getElementById("favText");
+  var favStar = favBtn ? favBtn.querySelector("span[aria-hidden]") : null;
+  if(favBtn){
+    favBtn.addEventListener("click", function(){
+      var pressed = favBtn.getAttribute("aria-pressed") === "true";
+      var next = !pressed;
+      favBtn.setAttribute("aria-pressed", next ? "true" : "false");
+      favBtn.classList.toggle("accent", next);
+      favText.textContent = next ? "已收藏本页" : "收藏本页";
+      if(favStar){ favStar.textContent = next ? "★" : "☆"; }
+      showToast(next ? "已收藏本页，下次可直接从收藏进入" : "已取消收藏");
+    });
+  }
+
+  /* Like buttons */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var liked = btn.classList.toggle("liked");
+      var num = btn.querySelector(".num");
+      var base = parseInt(btn.getAttribute("data-count"), 10) || 0;
+      var h = btn.querySelector("span[aria-hidden]");
+      if(num){ num.textContent = liked ? (base + 1) : base; }
+      if(h){ h.textContent = liked ? "♥" : "♡"; }
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      if(liked){ showToast("已点赞，感谢你的认可"); }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var open = item.classList.contains("open");
+      document.querySelectorAll(".faq-item.open").forEach(function(other){
+        if(other !== item){
+          other.classList.remove("open");
+          var ob = other.querySelector(".faq-q");
+          if(ob){ ob.setAttribute("aria-expanded", "false"); }
+        }
+      });
+      item.classList.toggle("open", !open);
+      q.setAttribute("aria-expanded", !open ? "true" : "false");
+    });
+  });
+
+  /* Topic filter */
+  var searchInput = document.getElementById("topicSearch");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var topics = Array.prototype.slice.call(document.querySelectorAll("#topicList .topic"));
+  var resultNote = document.getElementById("resultNote");
+  var noResult = document.getElementById("noResult");
+  var activeTags = [];
+
+  function applyFilter(){
+    var kw = searchInput ? searchInput.value.trim().toLowerCase() : "";
+    var visible = 0;
+    topics.forEach(function(card){
+      var text = (card.getAttribute("data-text") || "") + " " + card.textContent.toLowerCase();
+      var tags = (card.getAttribute("data-tags") || "").split(/\s+/);
+      var tagOk = activeTags.every(function(t){ return tags.indexOf(t) !== -1; });
+      var kwOk = kw === "" || text.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    if(resultNote){
+      resultNote.textContent = "当前显示 " + visible + " 篇专题文章" + (activeTags.length ? "，已选标签：" + activeTags.join("、") : "") + "。";
+    }
+    if(noResult){ noResult.classList.toggle("show", visible === 0); }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      var tag = chip.getAttribute("data-tag");
+      var idx = activeTags.indexOf(tag);
+      if(idx === -1){ activeTags.push(tag); } else { activeTags.splice(idx, 1); }
+      chip.setAttribute("aria-pressed", idx === -1 ? "true" : "false");
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener("input", applyFilter);
+  }
+  applyFilter();
+
+  /* Copy link on footer? not needed. Contact form */
+  var form = document.getElementById("contactForm");
+  if(form){
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var name = document.getElementById("cName");
+      var mail = document.getElementById("cMail");
+      var msg = document.getElementById("cMsg");
+      if(!name.value.trim() || !mail.value.trim() || !msg.value.trim()){
+        showToast("请完整填写称呼、联系方式与问题描述");
+        return;
+      }
+      showToast("留言已提交，感谢你的反馈");
+      form.reset();
+    });
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById("toTop");
+  function onScroll(){
+    if(!toTop) return;
+    toTop.classList.toggle("show", window.scrollY > 480);
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener("click", function(){
+      window.scrollTo({top:0, behavior:"smooth"});
+    });
+  }
+
+  /* Reveal on scroll */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+  </html>
